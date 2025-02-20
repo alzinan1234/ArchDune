@@ -683,3 +683,10 @@ img {
     grid-template-columns: auto;
   }
 }
+
+@media (min-width: 1441px) {
+    /* Styles for screens larger than 1920px */
+    .podt-meta-dec-text table tr .p-m-d-t-seccend-text b {
+      margin-left: -35px !important;
+    }
+  }
