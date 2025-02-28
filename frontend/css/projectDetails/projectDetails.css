@@ -542,12 +542,13 @@
   width: 20%;
 }
 
-.s-po-s-pr-image{
+.s-po-s-pr-image {
   width: 160px;
   height: 90px;
   margin-bottom: 10px;
 }
-.s-po-s-pr-image img{
+
+.s-po-s-pr-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -563,25 +564,32 @@
   .v-proj-section .all-v-proj-item {
     width: 100%;
   }
+
   .all-v-proj-item {
     display: none;
   }
+
   .v-proj-section .all-v-proj-item .v-proj-list {
     display: block;
   }
+
   .h-closed {
     display: none;
   }
+
   .mobile-v-proj-btn {
     display: block;
     cursor: pointer;
   }
+
   .mobile-v-proj-btn .mobile-v-proj-icon {
     font-size: 26px;
   }
+
   .acktivat {
     display: block;
   }
+
   .acktivatMenus {
     display: none;
   }
@@ -595,37 +603,47 @@ img {
   .left-project-link {
     display: none;
   }
+
   .left-project-link {
     flex: 10%;
     padding: 15px;
   }
+
   .left-project-link h4 a {
     font-size: 15px;
   }
+
   .c-singal-project h4 a {
     font-size: 18px;
   }
+
   .center-all-projects {
     flex: 80%;
   }
+
   .c-singal-project {
     padding: 15px;
   }
+
   .podt-meta-short-dec p {
     padding: 8px 8px;
     margin-bottom: 0;
     line-height: 18px;
     font-size: 13px;
   }
+
   .podt-meta-dec-text p {
     font-size: 12px;
   }
+
   .podt-meta-read-more-section a {
     font-size: 12px;
   }
+
   .right-projects-recent-updates {
     flex: 20%;
   }
+
   .singal-recent-updates-container h4 a {
     font-size: 15px;
   }
@@ -635,28 +653,35 @@ img {
   .allProjectsection {
     flex-direction: column;
   }
+
   .left-project-link {
     flex: 10%;
     padding: 15px;
   }
+
   .left-project-link h4 a {
     font-size: 15px;
   }
+
   .c-singal-project h4 a {
     font-size: 18px;
   }
+
   .podt-meta-short-dec p {
     padding: 8px 8px;
     margin-bottom: 0;
     line-height: 18px;
     font-size: 13px;
   }
+
   .podt-meta-dec-text p {
     font-size: 12px;
   }
+
   .podt-meta-read-more-section a {
     font-size: 12px;
   }
+
   .singal-recent-updates-container h4 a {
     font-size: 15px;
   }
@@ -679,14 +704,34 @@ img {
   .c-s-p-i-image-gallery .similear-post h3 {
     font-size: 19px;
   }
+
   .similear-post .all-s-po-s-project {
     grid-template-columns: auto;
   }
 }
 
 @media (min-width: 1441px) {
-    /* Styles for screens larger than 1920px */
-    .podt-meta-dec-text table tr .p-m-d-t-seccend-text b {
-      margin-left: -8px !important;
-    }
+
+  /* Styles for screens larger than 1920px */
+  .podt-meta-dec-text table tr .p-m-d-t-seccend-text b {
+    margin-left: -8px !important;
   }
+}
+
+.p-m-d-t-frist-text {
+  width: 10%;
+  white-space: nowrap;
+  padding-right: 5px; 
+  text-align: left;
+}
+
+.p-m-d-t-seccend-text {
+  padding-left: 5px; 
+  text-align: left;
+}
+
+.p-m-d-t-seccend-text b {
+  margin: 0;
+  padding: 0;
+  display: inline;
+}
